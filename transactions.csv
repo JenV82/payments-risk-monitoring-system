@@ -1,0 +1,16 @@
+transaction_id,merchant_id,transaction_datetime,customer_id,amount,authorization_status,cvv2_result,avs_result
+T0001,1001,2026-12-08 08:00:00,C0001,200.00,Approved,Match,Full Match
+T0002,1001,2026-12-08 08:05:00,C0002,800.00,Declined,No Match,No Match
+T0003,1002,2026-12-08 08:10:00,C0003,950.00,Approved,Match,Full Match
+T0004,1002,2026-12-08 08:15:00,C0004,1200.00,Approved,Match,Full Match
+T0005,1002,2026-12-08 08:20:00,C0005,3500.00,Approved,Match,Full Match
+T0006,1003,2026-12-02 09:00:00,C0006,10000.00,Approved,Match,Full Match
+T0007,1003,2026-12-04 10:30:00,C0007,15000.00,Approved,Match,Full Match
+T0008,1003,2026-12-07 11:15:00,C0008,25000.00,Approved,Match,Full Match
+T0009,1004,2026-12-01 09:00:00,C0009,100.00,Approved,Match,Full Match
+T0010,1004,2026-12-02 10:00:00,C0010,150.00,Approved,Match,Full Match
+T0011,1004,2026-12-04 11:00:00,C0011,250.00,Approved,Match,Full Match
+T0012,1004,2026-12-05 12:00:00,C0012,500.00,Approved,Match,Full Match
+T0013,1004,2026-12-07 13:00:00,C0013,1000.00,Approved,Match,Full Match
+T0014,1005,2026-12-01 09:00:00,C0014,200.00,Approved,Match,Full Match
+T0015,1005,2026-12-02 10:00:00,C0015,1500.00,Approved,Match,Full Match

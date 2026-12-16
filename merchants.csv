@@ -1,0 +1,6 @@
+merchant_id,legal_name,dba,mcc,business_type,underwriting_risk,approved_avg_transaction,approved_monthly_volume,account_status
+1001,Summit Fitness LLC,Summit Fitness,7997,Gym and Fitness Center,Medium,200.00,100000.00,Active
+1002,Elevate Software LLC,Elevate Cloud,5734,SaaS,Low,1000.00,100000.00,Active
+1003,Rocky Mountain Home Services LLC,Rocky Mountain Handyman,1520,General Contractor,High,10000.00,400000.00,Active
+1004,Front Range Apparel LLC,Front Range Outfitters,5651,Retail Clothing Store,Low,100.00,50000.00,Active
+1005,Colorado Adventure Experiences LLC,Mountain Mysteries Adventure Park,7999,Tourist Attraction and Entertainment,Medium,200.00,300000.00,Suspended
